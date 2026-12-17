@@ -23,3 +23,13 @@ Earn my first bug bounty payout in USD/USDC, starting from basic web knowledge a
 ## Log
 
 - [2026-12-08](logs/2026-12-08.md) — Day 1: chose the bug bounty path and set the plan.
+- [2026-12-09](logs/2026-12-09.md) — Day 2: study note on access control & IDOR testing (lab still queued).
+- [2026-12-10](logs/2026-12-10.md) — Day 3: study note on authentication testing (lab still queued).
+- [2026-12-11](logs/2026-12-11.md) — Day 4: study note on XSS testing (lab still queued).
+- [2026-12-12](logs/2026-12-12.md) — Day 5: study note on SQL injection testing (lab still queued).
+- [2026-12-13](logs/2026-12-13.md) — Day 6: study note on Hacker101 CTF plan (lab still queued).
+- [2026-12-14](logs/2026-12-14.md) — Day 7: study note on Burp Suite workflow for labs (lab still queued).
+- [2026-12-15](logs/2026-12-15.md) — Day 8: study note on reading scope & rules before hunting (lab still queued).
+- [2026-12-16](logs/2026-12-16.md) — Day 9: study note on writing a triage-ready bug report (lab still queued).
+- [2026-12-17](logs/2026-12-17.md) — Day 10: study note on the two-account testing checklist (lab still queued).
+- [2026-12-18](logs/2026-12-18.md) — Day 11: study note on business logic flaws (lab still queued).
