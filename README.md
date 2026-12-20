@@ -33,3 +33,6 @@ Earn my first bug bounty payout in USD/USDC, starting from basic web knowledge a
 - [2026-12-16](logs/2026-12-16.md) — Day 9: study note on writing a triage-ready bug report (lab still queued).
 - [2026-12-17](logs/2026-12-17.md) — Day 10: study note on the two-account testing checklist (lab still queued).
 - [2026-12-18](logs/2026-12-18.md) — Day 11: study note on business logic flaws (lab still queued).
+- [2026-12-19](logs/2026-12-19.md) — Day 12: study note on CSRF testing (lab still queued).
+- [2026-12-20](logs/2026-12-20.md) — Day 13: study note on SSRF testing (lab still queued).
+- [2026-12-21](logs/2026-12-21.md) — Day 14: study note on XXE testing (lab still queued).
