@@ -38,3 +38,8 @@ Earn my first bug bounty payout in USD/USDC, starting from basic web knowledge a
 - [2026-12-21](logs/2026-12-21.md) — Day 14: study note on XXE testing (lab still queued).
 - [2026-12-22](logs/2026-12-22.md) — Day 15: study note on file upload vulnerabilities (lab still queued).
 - [2026-12-23](logs/2026-12-23.md) — Day 16: study note on path traversal (lab still queued).
+- [2026-12-24](logs/2026-12-24.md) — Day 17: study note on OS command injection (lab still queued).
+- [2026-12-25](logs/2026-12-25.md) — Day 18: study note on JWT vulnerabilities (lab still queued).
+- [2026-12-26](logs/2026-12-26.md) — Day 19: study note on OAuth 2.0 vulnerabilities (lab still queued).
+- [2026-12-27](logs/2026-12-27.md) — Day 20: study note on CORS misconfiguration (lab still queued).
+- [2026-12-28](logs/2026-12-28.md) — Day 21: study note on GraphQL API vulnerabilities (lab still queued).
