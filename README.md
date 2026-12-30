@@ -43,3 +43,5 @@ Earn my first bug bounty payout in USD/USDC, starting from basic web knowledge a
 - [2026-12-26](logs/2026-12-26.md) — Day 19: study note on OAuth 2.0 vulnerabilities (lab still queued).
 - [2026-12-27](logs/2026-12-27.md) — Day 20: study note on CORS misconfiguration (lab still queued).
 - [2026-12-28](logs/2026-12-28.md) — Day 21: study note on GraphQL API vulnerabilities (lab still queued).
+- [2026-12-29](logs/2026-12-29.md) — Day 22: study note on server-side template injection (lab still queued).
+- [2026-12-30](logs/2026-12-30.md) — Day 23: study note on insecure deserialization (lab still queued).
