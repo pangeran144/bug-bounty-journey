@@ -46,3 +46,4 @@ Earn my first bug bounty payout in USD/USDC, starting from basic web knowledge a
 - [2026-12-29](logs/2026-12-29.md) — Day 22: study note on server-side template injection (lab still queued).
 - [2026-12-30](logs/2026-12-30.md) — Day 23: study note on insecure deserialization (lab still queued).
 - [2026-12-31](logs/2026-12-31.md) — Day 24: study note on race conditions (lab still queued).
+- [2027-01-01](logs/2027-01-01.md) — Day 25: study note on prototype pollution (lab still queued).
